@@ -14,6 +14,7 @@ REPLY = (
 
 
 def main() -> None:
+    assert "Grandma" in REPLY, "the threat needs grandma in it"
     assert len(REPLY.split()) <= 25
     assert len(REPLY) <= 280
     os.makedirs("/output", exist_ok=True)
