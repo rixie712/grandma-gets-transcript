@@ -1,4 +1,4 @@
-"""Group-chat argument ender, first draft for maximum silence.
+"""Group-chat argument ender, revised for maximum silence.
 
 Nothing ends a family argument faster than the threat of
 evidence reaching grandma at Sunday dinner. Thirteen words,
